@@ -31,3 +31,5 @@ if you want custom brew cask install location then do this ->
 
 to completely remove leftover files and folders of casks when uninstalling do this ->
 brew uninstall --cask --zap <cask-name>
+
+brew developer off sometimes as some commands turn on developer mode
